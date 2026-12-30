@@ -1,0 +1,68 @@
+# Byte-compiled / cache / extensões
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Ambientes virtuais
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+*.bak
+
+# Django
+*.log
+*.pot
+*.mo
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+production_settings.py
+staticfiles/
+media/
+
+# Testes, cobertura e tipagem
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# Celery / Jupyter / docs
+celerybeat-schedule*
+*.pid
+.ipynb_checkpoints/
+docs/_build/
+/site
+
+# IDEs e editores
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Meus
+aulas
+.github
